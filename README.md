@@ -1,23 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Cesar Sanchez — Desarrollo web full-stack, Rust y aplicaciones de escritorio" src="./assets/header-light.svg" width="100%">
+  <img alt="Cesar Sanchez — Estudiante de Desarrollo de Aplicaciones Web" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <br>
 
-Estudiante de **2.º de Desarrollo de Aplicaciones Web (DAW)** en el IES Tetuán de las Victorias, Madrid.
-
-Me interesa construir software completo: la interfaz, el servidor y, cada vez más, aplicaciones nativas de escritorio en Rust. Aquí reúno lo que aprendo en el ciclo y lo que construyo por mi cuenta, con el estado real de cada proyecto.
-
-<br>
-
-## Ahora
-
-- **Formación** · 2.º DAW, curso 2026–2027, IES Tetuán de las Victorias
-- **Construyendo** · Ebanistería Único (Proyecto Intermodular) y LuniaTV (personal)
-- **Aprendiendo** · JavaScript moderno, PHP orientado a objetos, Laravel y Rust
-- **Buscando** · Prácticas (FCT) y primer empleo como desarrollador junior
+Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del ciclo: maquetación, programación en servidor con PHP y bases de datos.
 
 <br>
 
@@ -25,29 +14,23 @@ Me interesa construir software completo: la interfaz, el servidor y, cada vez m�
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>LuniaTV</h3>
-      <sub>Personal · En desarrollo · Repositorio privado</sub>
-      <p>Aplicación de escritorio nativa para Windows escrita en Rust.</p>
-      <sub>Rust</sub>
-    </td>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>Ebanistería Único</h3>
-      <sub>Proyecto Intermodular · Fase inicial · Repositorio privado</sub>
+      <sub>Proyecto Intermodular · En desarrollo · Repositorio privado</sub>
       <p>Plataforma web full-stack: proyecto intermodular de 2.º DAW.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dcesarsanchez/diseno-interfaces-web">Diseño de Interfaces Web</a></h3>
-      <sub>Académico · <a href="https://dcesarsanchez.github.io/diseno-interfaces-web/">ver demo ↗</a></sub>
-      <p>Web de tres páginas diseñada primero en Figma y maquetada a mano con HTML semántico y CSS, sin frameworks. Publicada con GitHub Pages.</p>
-      <sub>HTML5 · CSS3 · Figma</sub>
+      <sub>Módulo de Diseño de Interfaces Web · <a href="https://dcesarsanchez.github.io/diseno-interfaces-web/">ver demo ↗</a></sub>
+      <p>Web de tres páginas diseñada en Figma y maquetada a mano con HTML semántico y CSS, sin frameworks.</p>
+      <sub>HTML5 · CSS3 · Figma · GitHub Pages</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dcesarsanchez/curso-php">Curso PHP</a></h3>
-      <sub>Académico · Se actualiza durante el curso</sub>
-      <p>Ejercicios y tareas de servidor en PHP 8: formularios, sesiones, POO, PDO con MySQL y MVC, con un miniforo que incluye protección CSRF.</p>
+      <sub>Módulo de Desarrollo Web en Entorno Servidor</sub>
+      <p>Ejercicios y tareas de clase: formularios, sesiones, POO, PDO con MySQL y MVC, incluido un miniforo con protección CSRF.</p>
       <sub>PHP 8 · MySQL · HTML · CSS</sub>
     </td>
   </tr>
@@ -57,32 +40,53 @@ Me interesa construir software completo: la interfaz, el servidor y, cada vez m�
 
 ## Tecnologías
 
-| Área | Con lo que trabajo |
-| :-- | :-- |
-| **Frontend** | HTML5 semántico · CSS3 · JavaScript |
-| **Backend** | PHP 8 (POO, sesiones, MVC) · PDO · MySQL |
-| **Escritorio** | Rust · Cargo |
-| **Diseño** | Figma |
-| **Herramientas** | Git · GitHub · GitHub Pages · VS Code |
-| **Aprendiendo** | Laravel · JavaScript moderno |
+<table>
+  <tr>
+    <td width="140"><b>Frontend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css&theme=dark">
+        <img alt="HTML5, CSS3" src="https://skillicons.dev/icons?i=html,css&theme=light" height="40">
+      </picture>
+    </td>
+    <td><sub>HTML semántico y CSS, maquetación a partir de un diseño</sub></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,mysql&theme=dark">
+        <img alt="PHP, MySQL" src="https://skillicons.dev/icons?i=php,mysql&theme=light" height="40">
+      </picture>
+    </td>
+    <td><sub>PHP 8: formularios, sesiones y PDO · consultas SQL en MySQL</sub></td>
+  </tr>
+  <tr>
+    <td><b>Herramientas</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark">
+        <img alt="Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" height="40">
+      </picture>
+    </td>
+    <td><sub>Control de versiones, GitHub Pages y prototipos en Figma</sub></td>
+  </tr>
+  <tr>
+    <td><b>Aprendiendo</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,laravel&theme=dark">
+        <img alt="JavaScript, Laravel" src="https://skillicons.dev/icons?i=js,laravel&theme=light" height="40">
+      </picture>
+    </td>
+    <td><sub>JavaScript, PHP orientado a objetos y Laravel</sub></td>
+  </tr>
+</table>
 
 <br>
 
-## Intereses y objetivos
+## Prácticas y contacto
 
-- **Producto, no solo ejercicios.** Me gusta llevar una idea hasta algo que se pueda usar, cuidando la experiencia de uso tanto como el código.
-- **Rust y software nativo.** Aplicaciones de escritorio rápidas, ligeras y bien diseñadas.
-- **Full-stack.** Entender el recorrido completo de una aplicación web, de la interfaz a la base de datos.
-- **Trabajar con método.** Control de versiones, ramas por funcionalidad, versionado semántico y changelog.
-
-**Próximo paso:** terminar DAW, hacer las prácticas y entrar en un equipo como desarrollador junior, sin dejar de construir proyectos propios.
-
-<br>
-
-## Contacto
+Busco prácticas (FCT) como desarrollador web para aplicar lo aprendido en el ciclo dentro de un equipo y seguir formándome.
 
 [cesardsanchezdev@gmail.com](mailto:cesardsanchezdev@gmail.com) · [github.com/dcesarsanchez](https://github.com/dcesarsanchez)
-
-<br>
-
-<sub>Los repositorios privados aparecen sin enlace ni detalles.</sub>

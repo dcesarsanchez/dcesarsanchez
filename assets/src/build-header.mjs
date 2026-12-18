@@ -25,8 +25,8 @@ const F = {
 const CONTENT = {
   eyebrow: 'DCESARSANCHEZ / PORTFOLIO',
   name: 'Cesar Sanchez',
-  role: 'Desarrollo web full-stack, Rust y aplicaciones de escritorio',
-  meta: ['2.º DAW · 2026–2027', 'Madrid, España', 'En formación'],
+  role: 'Estudiante de Desarrollo de Aplicaciones Web',
+  meta: ['2.º DAW · 2026–2027', 'Madrid, España', 'Buscando prácticas (FCT)'],
 };
 
 const THEMES = {
