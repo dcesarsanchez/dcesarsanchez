@@ -45,8 +45,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td width="140"><b>Frontend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css&theme=dark">
-        <img alt="HTML5, CSS3" src="https://skillicons.dev/icons?i=html,css&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss&theme=dark">
+        <img alt="HTML5, CSS3" src="https://skillicons.dev/icons?i=html%2Ccss&theme=light" height="40">
       </picture>
     </td>
     <td><sub>HTML semántico y CSS, maquetación a partir de un diseño</sub></td>
@@ -55,8 +55,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,mysql&theme=dark">
-        <img alt="PHP, MySQL" src="https://skillicons.dev/icons?i=php,mysql&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cmysql&theme=dark">
+        <img alt="PHP, MySQL" src="https://skillicons.dev/icons?i=php%2Cmysql&theme=light" height="40">
       </picture>
     </td>
     <td><sub>PHP 8: formularios, sesiones y PDO · consultas SQL en MySQL</sub></td>
@@ -65,8 +65,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td><b>Herramientas</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark">
-        <img alt="Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=dark">
+        <img alt="Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=light" height="40">
       </picture>
     </td>
     <td><sub>Control de versiones, GitHub Pages y prototipos en Figma</sub></td>
@@ -75,8 +75,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td><b>Aprendiendo</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,laravel&theme=dark">
-        <img alt="JavaScript, Laravel" src="https://skillicons.dev/icons?i=js,laravel&theme=light" height="40">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Claravel&theme=dark">
+        <img alt="JavaScript, Laravel" src="https://skillicons.dev/icons?i=js%2Claravel&theme=light" height="40">
       </picture>
     </td>
     <td><sub>JavaScript, PHP orientado a objetos y Laravel</sub></td>
