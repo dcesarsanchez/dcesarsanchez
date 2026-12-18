@@ -43,10 +43,10 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
 <table>
   <tr>
     <td width="140"><b>Frontend</b></td>
-    <td width="170">
+    <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss&theme=dark">
-        <img alt="HTML5, CSS3" src="https://skillicons.dev/icons?i=html%2Ccss&theme=light" height="36">
+        <img alt="HTML5, CSS3" src="https://skillicons.dev/icons?i=html%2Ccss&theme=light" width="78">
       </picture>
     </td>
     <td><sub>HTML semántico y CSS, maquetación a partir de un diseño</sub></td>
@@ -56,7 +56,7 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cmysql&theme=dark">
-        <img alt="PHP, MySQL" src="https://skillicons.dev/icons?i=php%2Cmysql&theme=light" height="36">
+        <img alt="PHP, MySQL" src="https://skillicons.dev/icons?i=php%2Cmysql&theme=light" width="78">
       </picture>
     </td>
     <td><sub>PHP 8: formularios, sesiones y PDO · consultas SQL en MySQL</sub></td>
@@ -66,7 +66,7 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=dark">
-        <img alt="Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=light" height="36">
+        <img alt="Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=light" width="163">
       </picture>
     </td>
     <td><sub>Control de versiones, GitHub Pages y prototipos en Figma</sub></td>
@@ -76,7 +76,7 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Claravel&theme=dark">
-        <img alt="JavaScript, Laravel" src="https://skillicons.dev/icons?i=js%2Claravel&theme=light" height="36">
+        <img alt="JavaScript, Laravel" src="https://skillicons.dev/icons?i=js%2Claravel&theme=light" width="78">
       </picture>
     </td>
     <td><sub>JavaScript, PHP orientado a objetos y Laravel</sub></td>
