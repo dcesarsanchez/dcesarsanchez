@@ -48,8 +48,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss&theme=dark">
         <img alt="HTML5, CSS3" src="https://skillicons.dev/icons?i=html%2Ccss&theme=light" width="78">
       </picture>
+      <br><sub>HTML semántico y CSS, maquetación a partir de un diseño</sub>
     </td>
-    <td><sub>HTML semántico y CSS, maquetación a partir de un diseño</sub></td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
@@ -58,8 +58,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cmysql&theme=dark">
         <img alt="PHP, MySQL" src="https://skillicons.dev/icons?i=php%2Cmysql&theme=light" width="78">
       </picture>
+      <br><sub>PHP 8: formularios, sesiones y PDO · consultas SQL en MySQL</sub>
     </td>
-    <td><sub>PHP 8: formularios, sesiones y PDO · consultas SQL en MySQL</sub></td>
   </tr>
   <tr>
     <td><b>Herramientas</b></td>
@@ -68,8 +68,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=dark">
         <img alt="Git, GitHub, VS Code, Figma" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Cfigma&theme=light" width="163">
       </picture>
+      <br><sub>Control de versiones, GitHub Pages y prototipos en Figma</sub>
     </td>
-    <td><sub>Control de versiones, GitHub Pages y prototipos en Figma</sub></td>
   </tr>
   <tr>
     <td><b>Aprendiendo</b></td>
@@ -78,8 +78,8 @@ Curso 2.º de DAW en el IES Tetuán de las Victorias. Aquí está mi trabajo del
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Claravel&theme=dark">
         <img alt="JavaScript, Laravel" src="https://skillicons.dev/icons?i=js%2Claravel&theme=light" width="78">
       </picture>
+      <br><sub>JavaScript, PHP orientado a objetos y Laravel</sub>
     </td>
-    <td><sub>JavaScript, PHP orientado a objetos y Laravel</sub></td>
   </tr>
 </table>
 
