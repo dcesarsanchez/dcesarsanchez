@@ -14,12 +14,10 @@ Me interesa construir software completo: la interfaz, el servidor y, cada vez m�
 
 ## Ahora
 
-|  |  |
-| :-- | :-- |
-| **Formación** | 2.º DAW · curso 2026–2027 · IES Tetuán de las Victorias |
-| **Construyendo** | Ebanistería Único (Proyecto Intermodular) y LuniaTV (personal) |
-| **Aprendiendo** | JavaScript moderno, PHP orientado a objetos, Laravel y Rust |
-| **Buscando** | Prácticas (FCT) y primer empleo como desarrollador junior |
+- **Formación** · 2.º DAW, curso 2026–2027, IES Tetuán de las Victorias
+- **Construyendo** · Ebanistería Único (Proyecto Intermodular) y LuniaTV (personal)
+- **Aprendiendo** · JavaScript moderno, PHP orientado a objetos, Laravel y Rust
+- **Buscando** · Prácticas (FCT) y primer empleo como desarrollador junior
 
 <br>
 
@@ -29,26 +27,26 @@ Me interesa construir software completo: la interfaz, el servidor y, cada vez m�
   <tr>
     <td width="50%" valign="top">
       <h3>LuniaTV</h3>
-      <sub><code>personal</code> · <code>en desarrollo</code> · <code>repositorio privado</code></sub>
+      <sub>Personal · En desarrollo · Repositorio privado</sub>
       <p>Aplicación de escritorio nativa para Windows escrita en Rust.</p>
       <sub>Rust</sub>
     </td>
     <td width="50%" valign="top">
       <h3>Ebanistería Único</h3>
-      <sub><code>Proyecto Intermodular</code> · <code>fase inicial</code> · <code>repositorio privado</code></sub>
+      <sub>Proyecto Intermodular · Fase inicial · Repositorio privado</sub>
       <p>Plataforma web full-stack: proyecto intermodular de 2.º DAW.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dcesarsanchez/diseno-interfaces-web">Diseño de Interfaces Web</a></h3>
-      <sub><code>académico</code> · <a href="https://dcesarsanchez.github.io/diseno-interfaces-web/">ver demo ↗</a></sub>
+      <sub>Académico · <a href="https://dcesarsanchez.github.io/diseno-interfaces-web/">ver demo ↗</a></sub>
       <p>Web de tres páginas diseñada primero en Figma y maquetada a mano con HTML semántico y CSS, sin frameworks. Publicada con GitHub Pages.</p>
       <sub>HTML5 · CSS3 · Figma</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/dcesarsanchez/curso-php">Curso PHP</a></h3>
-      <sub><code>académico</code> · <code>se actualiza durante el curso</code></sub>
+      <sub>Académico · Se actualiza durante el curso</sub>
       <p>Ejercicios y tareas de servidor en PHP 8: formularios, sesiones, POO, PDO con MySQL y MVC, con un miniforo que incluye protección CSRF.</p>
       <sub>PHP 8 · MySQL · HTML · CSS</sub>
     </td>
@@ -87,4 +85,4 @@ Me interesa construir software completo: la interfaz, el servidor y, cada vez m�
 
 <br>
 
-<sub>Los proyectos privados se muestran sin enlace ni detalles. Cabecera generada con <a href="./assets/src/build-header.mjs"><code>assets/src</code></a>.</sub>
+<sub>Los repositorios privados aparecen sin enlace ni detalles.</sub>
